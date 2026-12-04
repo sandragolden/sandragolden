@@ -19,7 +19,7 @@ the number <img src="./static/emoji/two.png" width="22" /><img src="./static/emo
 <img align="left" alt="Sandra Golden | LinkedIn" width="22px" src="./static/emoji/linkedin.png" /> <a href="https://www.linkedin.com/in/sandragolden/">in/sandragolden</a>
 <br/><br/>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C817%20hrs%2028%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C819%20hrs%201%20min-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue)
 
@@ -62,13 +62,18 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    25 mins             █████████░░░░░░░░░░░░░░░░   34.66 % 
+Markdown                 23 mins             ████████░░░░░░░░░░░░░░░░░   32.92 % 
+Text                     15 mins             █████░░░░░░░░░░░░░░░░░░░░   21.11 % 
+JavaScript               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🔥 Editors: 
-Claude Code              0 secs              █████████████████████████   100.00 % 
+Claude Code              58 mins             ████████████████████░░░░░   81.06 % 
+VS Code                  13 mins             █████░░░░░░░░░░░░░░░░░░░░   18.94 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      1 hr 12 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -84,5 +89,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/03/2026 09:45:19 UTC
+ Last Updated on 12/04/2026 16:40:41 UTC
 <!--END_SECTION:waka-->
