@@ -19,7 +19,7 @@ the number <img src="./static/emoji/two.png" width="22" /><img src="./static/emo
 <img align="left" alt="Sandra Golden | LinkedIn" width="22px" src="./static/emoji/linkedin.png" /> <a href="https://www.linkedin.com/in/sandragolden/">in/sandragolden</a>
 <br/><br/>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C819%20hrs%201%20min-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C822%20hrs%2024%20mins-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue)
 
@@ -27,7 +27,7 @@ the number <img src="./static/emoji/two.png" width="22" /><img src="./static/emo
 
 > 📦 8.4 MB Used in GitHub's Storage 
  > 
-> 🏆 614 Contributions in the Year 2026
+> 🏆 615 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -38,19 +38,19 @@ the number <img src="./static/emoji/two.png" width="22" /><img src="./static/emo
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1148 commits        ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
-🌆 Daytime                2730 commits        █████████████░░░░░░░░░░░░   53.88 % 
-🌃 Evening                988 commits         █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
+🌞 Morning                1149 commits        ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+🌆 Daytime                2730 commits        █████████████░░░░░░░░░░░░   53.87 % 
+🌃 Evening                988 commits         █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
 🌙 Night                  201 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1065 commits        █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
-Tuesday                  839 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-Wednesday                1221 commits        ██████░░░░░░░░░░░░░░░░░░░   24.10 % 
+Monday                   1065 commits        █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
+Tuesday                  839 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
+Wednesday                1221 commits        ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
 Thursday                 854 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.85 % 
-Friday                   734 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
+Friday                   735 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
 Saturday                 247 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
 Sunday                   107 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 ```
@@ -62,18 +62,20 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Other                    25 mins             █████████░░░░░░░░░░░░░░░░   34.66 % 
-Markdown                 23 mins             ████████░░░░░░░░░░░░░░░░░   32.92 % 
-Text                     15 mins             █████░░░░░░░░░░░░░░░░░░░░   21.11 % 
-JavaScript               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Markdown                 2 hrs 30 mins       █████████████░░░░░░░░░░░░   50.85 % 
+Other                    41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+Python                   21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Text                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
 
 🔥 Editors: 
-Claude Code              58 mins             ████████████████████░░░░░   81.06 % 
-VS Code                  13 mins             █████░░░░░░░░░░░░░░░░░░░░   18.94 % 
+Claude Code              3 hrs 11 mins       ████████████████░░░░░░░░░   64.54 % 
+VS Code                  58 mins             █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
+IntelliJ IDEA            30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
+WebStorm                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
 
 💻 Operating System: 
-Mac                      1 hr 12 mins        █████████████████████████   100.00 % 
+Mac                      4 hrs 56 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -89,5 +91,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/04/2026 16:40:41 UTC
+ Last Updated on 12/05/2026 16:50:12 UTC
 <!--END_SECTION:waka-->
