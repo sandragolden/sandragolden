@@ -19,7 +19,7 @@ the number <img src="./static/emoji/two.png" width="22" /><img src="./static/emo
 <img align="left" alt="Sandra Golden | LinkedIn" width="22px" src="./static/emoji/linkedin.png" /> <a href="https://www.linkedin.com/in/sandragolden/">in/sandragolden</a>
 <br/><br/>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C825%20hrs%2014%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C827%20hrs%207%20mins-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue)
 
@@ -62,20 +62,21 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Markdown                 2 hrs 30 mins       █████████████░░░░░░░░░░░░   50.85 % 
-Other                    41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Python                   21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
-JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-Text                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+Markdown                 3 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   37.25 % 
+Other                    1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
+Apex                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Python                   58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
+YAML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 11 mins       ████████████████░░░░░░░░░   64.54 % 
-VS Code                  58 mins             █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
-IntelliJ IDEA            30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-WebStorm                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
+Claude Code              4 hrs 22 mins       ████████████░░░░░░░░░░░░░   48.69 % 
+IntelliJ IDEA            2 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   27.87 % 
+VS Code                  1 hr 49 mins        █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
+WebStorm                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+PyCharm                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 💻 Operating System: 
-Mac                      4 hrs 56 mins       █████████████████████████   100.00 % 
+Mac                      9 hrs               █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -91,5 +92,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/08/2026 20:03:03 UTC
+ Last Updated on 12/09/2026 23:04:21 UTC
 <!--END_SECTION:waka-->
