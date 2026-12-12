@@ -62,21 +62,21 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Markdown                 4 hrs 21 mins       ███████████░░░░░░░░░░░░░░   42.28 % 
-Other                    1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-Apex                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
-Python                   58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
-JSON                     34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+Markdown                 2 hrs 14 mins       ████████░░░░░░░░░░░░░░░░░   33.14 % 
+Other                    1 hr 15 mins        █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+Apex                     56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
+Python                   36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
+YAML                     33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 42 mins       ███████████░░░░░░░░░░░░░░   45.62 % 
-IntelliJ IDEA            2 hrs 30 mins       ██████░░░░░░░░░░░░░░░░░░░   24.34 % 
-VS Code                  2 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
-WebStorm                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
-PyCharm                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Claude Code              2 hrs 29 mins       █████████░░░░░░░░░░░░░░░░   36.84 % 
+IntelliJ IDEA            1 hr 59 mins        ███████░░░░░░░░░░░░░░░░░░   29.51 % 
+VS Code                  1 hr 44 mins        ██████░░░░░░░░░░░░░░░░░░░   25.69 % 
+WebStorm                 30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
+PyCharm                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 
 💻 Operating System: 
-Mac                      10 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      6 hrs 46 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -92,5 +92,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 01:05:51 UTC
+ Last Updated on 12/12/2026 23:37:50 UTC
 <!--END_SECTION:waka-->
