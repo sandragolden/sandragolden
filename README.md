@@ -62,21 +62,20 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Markdown                 1 hr 55 mins        ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
-XML                      1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Other                    1 hr 4 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-JavaScript               32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-JSON                     31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
+XML                      1 hr 19 mins        ███████░░░░░░░░░░░░░░░░░░   29.54 % 
+Markdown                 36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
+Shell Script             27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+Python                   27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+JSON                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 1 min         ██████████░░░░░░░░░░░░░░░   40.10 % 
-WebStorm                 2 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   31.14 % 
-VS Code                  1 hr 28 mins        █████░░░░░░░░░░░░░░░░░░░░   19.45 % 
-IntelliJ IDEA            17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
-PyCharm                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
+WebStorm                 2 hrs 20 mins       █████████████░░░░░░░░░░░░   52.35 % 
+VS Code                  1 hr 13 mins        ███████░░░░░░░░░░░░░░░░░░   27.57 % 
+Claude Code              41 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+PyCharm                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
 
 💻 Operating System: 
-Mac                      7 hrs 33 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 28 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -92,5 +91,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/22/2026 15:34:35 UTC
+ Last Updated on 12/23/2026 15:29:48 UTC
 <!--END_SECTION:waka-->
