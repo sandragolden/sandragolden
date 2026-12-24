@@ -62,20 +62,20 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-XML                      1 hr 19 mins        ███████░░░░░░░░░░░░░░░░░░   29.54 % 
-Markdown                 36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
-Shell Script             27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-Python                   27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
-JSON                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
+XML                      1 hr 19 mins        █████████░░░░░░░░░░░░░░░░   35.64 % 
+Markdown                 36 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+Python                   27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+JSON                     23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
+Other                    20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.39 % 
 
 🔥 Editors: 
-WebStorm                 2 hrs 20 mins       █████████████░░░░░░░░░░░░   52.35 % 
-VS Code                  1 hr 13 mins        ███████░░░░░░░░░░░░░░░░░░   27.57 % 
-Claude Code              41 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
-PyCharm                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
+WebStorm                 1 hr 54 mins        █████████████░░░░░░░░░░░░   51.58 % 
+VS Code                  1 hr 2 mins         ███████░░░░░░░░░░░░░░░░░░   28.22 % 
+Claude Code              32 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+PyCharm                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 
 💻 Operating System: 
-Mac                      4 hrs 28 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 42 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -91,5 +91,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/23/2026 15:29:48 UTC
+ Last Updated on 12/24/2026 15:22:25 UTC
 <!--END_SECTION:waka-->
