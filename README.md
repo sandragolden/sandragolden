@@ -19,7 +19,7 @@ the number <img src="./static/emoji/two.png" width="22" /><img src="./static/emo
 <img align="left" alt="Sandra Golden | LinkedIn" width="22px" src="./static/emoji/linkedin.png" /> <a href="https://www.linkedin.com/in/sandragolden/">in/sandragolden</a>
 <br/><br/>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C837%20hrs%2057%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C838%20hrs%2046%20mins-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue)
 
@@ -62,20 +62,21 @@ Sunday                   107 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-XML                      1 hr 19 mins        █████████░░░░░░░░░░░░░░░░   35.64 % 
-Markdown                 36 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
-Python                   27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
-JSON                     23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
-Other                    20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.39 % 
+Other                    20 mins             ███████░░░░░░░░░░░░░░░░░░   29.84 % 
+.env file                12 mins             █████░░░░░░░░░░░░░░░░░░░░   18.10 % 
+Apex                     8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
+Bash                     8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
+TypeScript               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
 
 🔥 Editors: 
-WebStorm                 1 hr 54 mins        █████████████░░░░░░░░░░░░   51.58 % 
-VS Code                  1 hr 2 mins         ███████░░░░░░░░░░░░░░░░░░   28.22 % 
-Claude Code              32 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
-PyCharm                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
+WebStorm                 34 mins             █████████████████░░░░░░░░   69.01 % 
+IntelliJ IDEA            8 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+Claude Code              3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+VS Code                  1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+DataGrip                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
 
 💻 Operating System: 
-Mac                      3 hrs 42 mins       █████████████████████████   100.00 % 
+Mac                      49 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -91,5 +92,5 @@ Shell                    4 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/24/2026 15:22:25 UTC
+ Last Updated on 12/25/2026 15:29:28 UTC
 <!--END_SECTION:waka-->
